@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual Environment
+.venv/
+env/
+venv/
+
+# Output
+output_ER/
+*.png
+*.dot
+
