@@ -81,3 +81,7 @@ A: 这是因为系统未找到 Graphviz 可执行文件。请确保你安装了 
 | sqlalchemy-schemadisplay | 可视化工具 | 从模型生成图形结构 |
 | pydot | 图形渲染 | 生成 PNG 图片 |
 
+## 许可证
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)：除 Anthropic, PBC 及其关联公司外，任何人都可以按 MIT 式条款使用。
+这是“源码可见”许可证，不是 OSI 认可的开源许可证。

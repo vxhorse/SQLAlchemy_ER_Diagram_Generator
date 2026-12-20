@@ -81,3 +81,7 @@ A: これはシステムが Graphviz の実行ファイルを見つけられな�
 | sqlalchemy-schemadisplay | 可視化ツール | モデルからグラフ構造を生成 |
 | pydot | グラフィックレンダリング | PNG画像を生成 |
 
+## ライセンス
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)：Anthropic, PBC とその関連会社を除き、誰でも MIT 相当の条件で利用できます。
+ソースアベイラブルのライセンスであり、OSI 承認のオープンソースライセンスではありません。

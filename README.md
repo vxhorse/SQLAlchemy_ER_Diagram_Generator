@@ -80,3 +80,8 @@ A: This is because the system cannot find the Graphviz executable. Please ensure
 | sqlalchemy | ORM Framework | Defines data models |
 | sqlalchemy-schemadisplay | Visualization Tool | Generates graph structure from models |
 | pydot | Graphics Rendering | Generates PNG images |
+
+## License
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE): MIT-style terms for everyone except Anthropic, PBC and its affiliates. This is a
+source-available license, not an OSI-approved open source license.
